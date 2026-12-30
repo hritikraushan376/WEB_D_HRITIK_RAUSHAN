@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220">
+  <defs>
+    <linearGradient id="band" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#334155"/>
+      <stop offset="50%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="cup" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#020617"/>
+    </linearGradient>
+    <filter id="hshadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#000" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <ellipse cx="110" cy="196" rx="60" ry="8" fill="#000" opacity="0.1"/>
+  <g filter="url(#hshadow)">
+    <!-- Headband outer -->
+    <path d="M44 122 C44 50, 176 50, 176 122" fill="none" stroke="url(#band)" stroke-width="18" stroke-linecap="round"/>
+    <!-- Headband inner cushion -->
+    <path d="M56 108 C56 62, 164 62, 164 108" fill="none" stroke="#475569" stroke-width="6" stroke-linecap="round"/>
+    <!-- Metal sliders -->
+    <rect x="38" y="108" width="12" height="26" rx="4" fill="#94a3b8"/>
+    <rect x="170" y="108" width="12" height="26" rx="4" fill="#94a3b8"/>
+    <!-- Left ear cup -->
+    <rect x="28" y="122" width="34" height="58" rx="16" fill="url(#cup)"/>
+    <rect x="54" y="126" width="16" height="50" rx="8" fill="#334155"/>
+    <circle cx="43" cy="151" r="8" fill="#2874f0" opacity="0.9"/>
+    <!-- Right ear cup -->
+    <rect x="158" y="122" width="34" height="58" rx="16" fill="url(#cup)"/>
+    <rect x="150" y="126" width="16" height="50" rx="8" fill="#334155"/>
+    <circle cx="177" cy="151" r="8" fill="#2874f0" opacity="0.9"/>
+  </g>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220">
+  <defs>
+    <linearGradient id="strap" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="50%" stop-color="#334155"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="case" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#475569"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <filter id="wshadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#000" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <ellipse cx="110" cy="204" rx="44" ry="7" fill="#000" opacity="0.1"/>
+  <g filter="url(#wshadow)">
+    <!-- Top & bottom strap -->
+    <rect x="82" y="16" width="56" height="54" rx="10" fill="url(#strap)"/>
+    <rect x="82" y="148" width="56" height="54" rx="10" fill="url(#strap)"/>
+    <!-- Side crown button -->
+    <rect x="158" y="88" width="10" height="22" rx="4" fill="#94a3b8"/>
+    <rect x="158" y="118" width="8" height="14" rx="3" fill="#64748b"/>
+    <!-- Watch body -->
+    <rect x="62" y="58" width="96" height="104" rx="24" fill="url(#case)" stroke="#94a3b8" stroke-width="2"/>
+    <!-- Watch display -->
+    <rect x="70" y="66" width="80" height="88" rx="18" fill="#020617"/>
+    <!-- Activity ring -->
+    <circle cx="110" cy="108" r="28" fill="none" stroke="#1e293b" stroke-width="6"/>
+    <circle cx="110" cy="108" r="28" fill="none" stroke="#2874f0" stroke-width="6" stroke-dasharray="130 50" stroke-linecap="round"/>
+    <circle cx="110" cy="108" r="20" fill="none" stroke="#ffe500" stroke-width="5" stroke-dasharray="95 40" stroke-linecap="round"/>
+    <!-- Time -->
+    <text x="110" y="112" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle">10:09</text>
+    <text x="110" y="144" font-family="Arial, sans-serif" font-size="8" fill="#94a3b8" text-anchor="middle">8,420 STEPS</text>
+  </g>
+</svg>

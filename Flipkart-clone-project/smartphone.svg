@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220">
+  <defs>
+    <linearGradient id="phoneBody" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2c3e50"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="phoneScreen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2874f0"/>
+      <stop offset="55%" stop-color="#60a5fa"/>
+      <stop offset="100%" stop-color="#1e3a8a"/>
+    </linearGradient>
+    <filter id="shadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#000" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <ellipse cx="110" cy="202" rx="52" ry="8" fill="#000" opacity="0.1"/>
+  <g filter="url(#shadow)">
+    <!-- Back phone silhouette -->
+    <rect x="46" y="26" width="84" height="162" rx="14" fill="url(#phoneBody)"/>
+    <rect x="56" y="38" width="32" height="46" rx="8" fill="#0f172a"/>
+    <circle cx="72" cy="52" r="8" fill="#1e293b" stroke="#64748b" stroke-width="2"/>
+    <circle cx="72" cy="52" r="3" fill="#38bdf8"/>
+    <circle cx="72" cy="72" r="8" fill="#1e293b" stroke="#64748b" stroke-width="2"/>
+    <circle cx="72" cy="72" r="3" fill="#38bdf8"/>
+    <circle cx="96" cy="52" r="3" fill="#fde047"/>
+    <!-- Front phone -->
+    <rect x="86" y="18" width="90" height="174" rx="15" fill="#111827" stroke="#475569" stroke-width="2"/>
+    <rect x="92" y="25" width="78" height="160" rx="10" fill="url(#phoneScreen)"/>
+    <!-- Wallpaper glow -->
+    <circle cx="150" cy="68" r="28" fill="#ffffff" opacity="0.18"/>
+    <circle cx="114" cy="136" r="34" fill="#ffe500" opacity="0.18"/>
+    <!-- Punch-hole camera -->
+    <circle cx="131" cy="33" r="3" fill="#0f172a"/>
+    <!-- Time text -->
+    <text x="131" y="76" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#ffffff" text-anchor="middle">10:30</text>
+    <text x="131" y="92" font-family="Arial, sans-serif" font-size="9" fill="#e0f2fe" text-anchor="middle">5G Ultra</text>
+    <!-- Bottom indicator -->
+    <rect x="116" y="177" width="30" height="3" rx="1.5" fill="#ffffff" opacity="0.8"/>
+  </g>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 200">
+  <defs>
+    <linearGradient id="lid" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#334155"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1d4ed8"/>
+      <stop offset="50%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="base" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#94a3b8"/>
+    </linearGradient>
+    <filter id="lshadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#000" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <ellipse cx="130" cy="176" rx="102" ry="8" fill="#000" opacity="0.1"/>
+  <g filter="url(#lshadow)">
+    <!-- Screen bezel -->
+    <rect x="40" y="26" width="180" height="118" rx="8" fill="url(#lid)" stroke="#64748b" stroke-width="2"/>
+    <!-- Display -->
+    <rect x="48" y="34" width="164" height="100" rx="3" fill="url(#screen)"/>
+    <!-- Abstract desktop graphics -->
+    <path d="M48 112 Q105 68 156 100 T212 86 L212 134 L48 134 Z" fill="#ffffff" opacity="0.16"/>
+    <circle cx="172" cy="64" r="18" fill="#ffe500" opacity="0.25"/>
+    <!-- Taskbar -->
+    <rect x="48" y="124" width="164" height="10" fill="#0f172a" opacity="0.65"/>
+    <rect x="112" y="127" width="36" height="4" rx="2" fill="#e2e8f0" opacity="0.9"/>
+    <!-- Webcam -->
+    <circle cx="130" cy="30" r="2" fill="#94a3b8"/>
+    <!-- Keyboard deck / base -->
+    <polygon points="34,144 226,144 242,164 18,164" fill="url(#base)"/>
+    <rect x="18" y="164" width="224" height="6" rx="3" fill="#64748b"/>
+    <!-- Notch -->
+    <rect x="108" y="164" width="44" height="3" rx="1.5" fill="#cbd5e1"/>
+    <!-- Keyboard hint -->
+    <polygon points="56,148 204,148 210,157 50,157" fill="#334155" opacity="0.85"/>
+    <rect x="112" y="159" width="36" height="4" rx="1.5" fill="#94a3b8"/>
+  </g>
+</svg>

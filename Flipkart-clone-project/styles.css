@@ -1,0 +1,215 @@
+/* Basic reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #f1f3f6;
+  color: #212121;
+}
+
+/* Top Header / Navbar */
+.navbar {
+  background-color: #2874f0;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 20px;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  font-style: italic;
+  color: white;
+  text-decoration: none;
+}
+
+.logo span {
+  color: #ffe500;
+  font-size: 14px;
+  margin-left: 4px;
+}
+
+/* Search Bar */
+.search-box {
+  display: flex;
+  flex: 1;
+  max-width: 550px;
+  min-width: 200px;
+}
+
+.search-box input {
+  width: 100%;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 4px 0 0 4px;
+  font-size: 14px;
+  outline: none;
+}
+
+.search-box a {
+  background-color: #ffe500;
+  color: #172337;
+  padding: 8px 16px;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 0 4px 4px 0;
+  font-size: 14px;
+}
+
+.search-box a:hover {
+  background-color: #f5d800;
+}
+
+/* Right Nav Links */
+.nav-links {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.nav-links a:hover,
+.sub-nav a:hover {
+  color: #ffe500;
+}
+
+/* Second Navigation Bar */
+.sub-nav {
+  background-color: #172337;
+  padding: 10px 20px;
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.sub-nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+/* Hero Banner */
+.hero {
+  background: linear-gradient(to right, #1e5bd7, #2874f0);
+  color: white;
+  text-align: center;
+  padding: 45px 20px;
+}
+
+.hero h1 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 15px;
+  margin-bottom: 18px;
+  color: #e8eefc;
+}
+
+.shop-btn {
+  background-color: #ffe500;
+  color: #172337;
+  padding: 10px 24px;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 4px;
+  display: inline-block;
+}
+
+.shop-btn:hover {
+  background-color: #f5d800;
+}
+
+/* Product Cards Section */
+.products {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 25px 20px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.card {
+  background-color: white;
+  width: 240px;
+  padding: 18px;
+  border-radius: 6px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+}
+
+.card .icon-box {
+  background-color: #ffffff;
+  height: 150px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px;
+  border-radius: 4px;
+  margin: 12px 0;
+}
+
+.card .icon-box img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.card h3 {
+  font-size: 18px;
+}
+
+.card p {
+  color: #555;
+  font-size: 13px;
+  margin-bottom: 10px;
+}
+
+.card a {
+  color: #2874f0;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.card a:hover {
+  text-decoration: underline;
+}
+
+/* Footer */
+.footer {
+  background-color: #172337;
+  color: white;
+  text-align: center;
+  padding: 18px;
+  margin-top: 25px;
+  font-size: 13px;
+}
+
+.footer a {
+  color: #ffe500;
+  text-decoration: none;
+  margin-left: 8px;
+}
