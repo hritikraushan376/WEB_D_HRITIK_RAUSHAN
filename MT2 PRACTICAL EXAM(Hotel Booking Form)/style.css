@@ -1,0 +1,155 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f3efe6;
+  color: #333333;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24px;
+}
+
+.booking-card {
+  width: 100%;
+  max-width: 680px;
+  background-color: #ffffff;
+  border-top: 5px solid #8b4a2b;
+  border-radius: 10px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  padding: 28px 32px 32px;
+}
+
+.form-title {
+  text-align: center;
+  color: #6e3b1e;
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 22px;
+}
+
+.form-section {
+  border: 1px solid #dddddd;
+  border-radius: 8px;
+  padding: 16px 20px 20px;
+  margin-bottom: 18px;
+}
+
+.form-section legend {
+  font-size: 13px;
+  font-weight: 600;
+  color: #5c4a3d;
+  padding: 0 8px;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group.full-width {
+  grid-column: 1 / -1;
+}
+
+.form-group label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #3d3d3d;
+  margin-bottom: 6px;
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  padding: 9px 12px;
+  font-size: 14px;
+  font-family: inherit;
+  border: 1.5px solid #cccccc;
+  border-radius: 5px;
+  background-color: #f4f6f8;
+  color: #2b2b2b;
+  outline: none;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+/* HTML5 Validation Styling */
+.form-group input:valid {
+  border-color: #4caf50;
+  background-color: #eef7ee;
+}
+
+.form-group input:invalid {
+  border-color: #c95c5c;
+  background-color: #fdf2f2;
+}
+
+.form-group select:focus,
+.form-group input:focus {
+  box-shadow: 0 0 0 2px rgba(139, 74, 43, 0.15);
+}
+
+.hint {
+  font-size: 11px;
+  color: #777777;
+  margin-top: 4px;
+}
+
+.form-actions {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 22px;
+}
+
+.btn {
+  padding: 10px 22px;
+  font-size: 14px;
+  font-weight: 600;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.btn:active {
+  transform: scale(0.98);
+}
+
+.btn-primary {
+  background-color: #9e522d;
+  color: #ffffff;
+}
+
+.btn-primary:hover {
+  background-color: #844222;
+}
+
+.btn-secondary {
+  background-color: #e4e4e4;
+  color: #333333;
+}
+
+.btn-secondary:hover {
+  background-color: #d4d4d4;
+}
+
+@media (max-width: 560px) {
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .booking-card {
+    padding: 22px 18px;
+  }
+}
