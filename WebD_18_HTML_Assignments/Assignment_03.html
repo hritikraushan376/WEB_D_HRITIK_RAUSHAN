@@ -4,32 +4,51 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Assignment 3 - Block and Inline Elements</title>
+
     <style>
-        /* Block elements occupy the available width and start on new lines */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+
+        h1 {
+            color: darkblue;
+        }
+
         .block {
             display: block;
             background-color: lightblue;
-            margin: 4px 0;
-            padding: 3px;
+            margin: 8px 0;
+            padding: 10px;
+            border: 1px solid blue;
         }
 
-        /* Inline elements occupy only the width required by their content */
         .inline {
             display: inline;
             background-color: lightgreen;
-            margin-right: 3px;
-            padding: 3px;
+            margin-right: 5px;
+            padding: 8px;
+            border: 1px solid green;
         }
     </style>
 </head>
 <body>
-    <!-- These div elements are block-level elements -->
-    <div class="block">Block 1</div>
-    <div class="block">Block 2</div>
 
-    <!-- These span elements are inline elements -->
+    <h1>Block and Inline Elements</h1>
+    <hr>
+
+    <h2>Block Elements</h2>
+    <div class="block">Block Element 1</div>
+    <div class="block">Block Element 2</div>
+    <div class="block">Block Element 3</div>
+
+    <h2>Inline Elements</h2>
     <span class="inline">Inline 1</span>
     <span class="inline">Inline 2</span>
     <span class="inline">Inline 3</span>
+
+    <hr>
+    <p>Block elements start on a new line, while inline elements appear in the same line.</p>
+
 </body>
 </html>
